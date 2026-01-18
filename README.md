@@ -1,8 +1,7 @@
-# AgentX: An Agentic AI for Smart Lab Scheduling
+# AgentX: An Agentic AI for GPU Orchestration
 
-### A Multi-Agent System for Intelligent Laboratory Booking
 
-AgentX is an intelligent, real-time web platform designed to solve the complex challenges of laboratory management at academic institutions like IIT Jodhpur. It replaces outdated manual booking systems with a fluid, conversational interface powered by a sophisticated multi-agent AI.
+AgentX is an intelligent, real-time web platform designed to solve the complex challenges of GPU allocation times . It replaces outdated manual booking systems with a fluid, conversational interface powered by a sophisticated multi-agent AI.
 
 The system empowers students and faculty to check lab availability, view schedules, and book resources using simple, natural language. Behind the scenes, a team of autonomous software agents collaborates to interpret requests, enforce constraints, and manage bookings, delivering an efficient, conflict-free, and intelligent scheduling experience.
 
